@@ -1,0 +1,11 @@
+{
+  "name": "امیرمحمد یوسفی",
+  "short_name": "Amir",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "icons": [{ "src": "/images/Profile.png", "sizes": "any", "type": "image/png" }]
+}
